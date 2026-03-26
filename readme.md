@@ -23,3 +23,7 @@ mkdir 00-git-local &&
 cd 00-git-local
 
 >Edition
+#ajouter une image git
+
+![logo](image/git-logo.png)
+
